@@ -1,6 +1,6 @@
 ---
 title: "Quantization-Aware Training for Edge"
-date: "2026-12-15"
+date: "2026-12-16"
 author: "Saranga Thenuwara"
 description: "Quantization-Aware Training for Edge."
 ---
